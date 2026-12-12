@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Yihan Wang</title>
+  <link rel="stylesheet" href="../portfolio-pages.css">
+</head>
+<body>
+<nav class="page-nav" aria-label="Portfolio">
+  <a class="brand" href="../index.html#home" aria-label="Yihan Wang, island homepage">YH</a>
+  <div class="nav-links">
+    <a href="../about/index.html">About me</a>
+    <a href="../experience/index.html">Experience</a>
+    <a href="../projects/index.html" aria-current="page">Projects</a>
+    <a href="../resume/index.html">Resume</a>
+    <a href="../contact/index.html">Contact</a>
+  </div>
+</nav>
+<main>
+<header class="page-hero"><div><h1>Projects</h1></div></header>
+<div class="portfolio-content">
+<section id="projects">
+
+<div class="cards">
+<article class="card">
+<div class="kicker">Full-stack</div>
+<h2>Makeup Appointment Web App</h2>
+<p>Built a full-stack appointment management system with RESTful APIs for booking creation, retrieval, and status management. Implemented JWT-secured admin access, availability scheduling, and database transactions to prevent double bookings. Added automated email notifications with background jobs and retries, API integration tests, and GitHub Actions CI.</p>
+<div class="tags">
+<span class="tag">JavaScript</span>
+<span class="tag">Node.js</span>
+<span class="tag">Express</span>
+<span class="tag">SQLite</span>
+<span class="tag">SendGrid API</span>
+</div>
+<div class="project-links">
+<a href="https://yihan-makeup.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+<a href="https://github.com/yhw688/makeup-booking" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</article>
+<article class="card">
+<div class="kicker">Full-stack Development</div>
+<h2>PostIt</h2>
+<p>Developed and deployed a MERN-based productivity application that allows users to create, organize, and manage digital sticky notes and reminders. Designed and implemented RESTful APIs for user registration, login, item management, and reminder scheduling. Implemented JWT-based authentication, email verification, password reset, and backend notification services using SendGrid and Twilio. Developed automated API tests to validate backend functionality and improve system reliability. Configured Docker Compose, MongoDB Atlas, and cloud deployment on DigitalOcean with a custom domain and HTTPS.</p>
+<div class="tags">
+<span class="tag">MongoDB</span>
+<span class="tag">Express.js</span>
+<span class="tag">React</span>
+<span class="tag">Node.js</span>
+<span class="tag">JWT</span>
+<span class="tag">SendGrid</span>
+<span class="tag">Twilio</span>
+<span class="tag">Docker</span>
+<span class="tag">DigitalOcean</span>
+</div>
+<div class="project-links">
+<a href="https://postit.arielfevry.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+<a href="https://github.com/arielfevry/postit-backend" target="_blank" rel="noopener noreferrer">Backend GitHub</a>
+<a href="https://github.com/arielfevry/postit-frontend" target="_blank" rel="noopener noreferrer">Frontend GitHub</a>
+</div>
+</article>
+<article class="card">
+<div class="kicker">Full-stack Development &amp; Conversational AI</div>
+<h2>ModelAdvisor</h2>
+<p>Developing a full-stack conversational AI platform that helps users identify suitable large language models (LLMs) for their specific application needs. As a Conversational Agent Engineer, I design and implement an intelligent agent that generates context-aware follow-up questions, extracts user requirements, and maps application needs to 34 evaluation skills across nine capability categories. The platform is designed to leverage benchmark evaluation data to generate ranked model recommendations with supporting explanations. I also contribute to scenario retrieval, few-shot prompting, human annotation processing, and agent evaluation workflows, comparing candidate open-source LLMs using precision, recall, and Jaccard similarity to improve skill identification accuracy.</p>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">FastAPI</span>
+<span class="tag">React</span>
+<span class="tag">LLMs</span>
+<span class="tag">Prompt Engineering</span>
+<span class="tag">Few-shot Learning</span>
+<span class="tag">Model Evaluation</span>
+</div>
+</article>
+<article class="card">
+<div class="kicker">Data Forecasting · IBM Z Datathon</div>
+<h2>FelineCast</h2>
+<p>Developed a data-driven forecasting and resource allocation project to support proactive management of free-roaming cat populations. Used historical animal shelter records, statistical modeling, and geographic visualizations to predict stray cat intake trends and identify high-risk areas where Trap-Neuter-Return (TNR) interventions may be most effective. Designed to help shelters, local governments, and community organizations make informed decisions about population management and resource allocation.</p>
+<div class="tags">
+<span class="tag">Data Analysis</span>
+<span class="tag">Statistical Modeling</span>
+<span class="tag">Geographic Visualization</span>
+<span class="tag">Forecasting</span>
+</div>
+<div class="project-links">
+<a href="https://www.youtube.com/watch?v=MKHApXLriiA" target="_blank" rel="noopener noreferrer">Watch Demo</a>
+<a href="https://github.com/yhw688/FelineCast" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</article>
+<article class="card">
+<div class="kicker">Agentic AI &amp; Business Process Automation</div>
+<h2>JS Industrial AI Agent</h2>
+<p>Developed an AI-powered commercial intake pipeline to automate the processing of customer inquiries across multiple communication channels, including WhatsApp, email, and web chat. Designed a multi-stage processing workflow using Python, FastAPI, and Azure OpenAI to perform language translation, intent classification, customer requirement extraction, and structured information generation. Integrated the pipeline with HubSpot CRM to automate the creation of Contacts, Tickets, and Deals based on customer requests. Conducted iterative testing and prompt refinement to improve information extraction accuracy and workflow reliability. The project explored how conversational AI and CRM integration can reduce repetitive manual tasks and streamline business operations.</p>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">FastAPI</span>
+<span class="tag">Azure OpenAI</span>
+<span class="tag">Prompt Engineering</span>
+<span class="tag">REST APIs</span>
+<span class="tag">HubSpot CRM</span>
+<span class="tag">Docker</span>
+</div>
+</article>
+<article class="card">
+<div class="kicker">Data Analysis</div>
+<h2>ScriptGap</h2>
+<p>Analyzed 50GB+ of Chrome UX Report data using Python and SQL (BigQuery), developing script-level metrics to quantify real-world web reading demand across 120+ writing systems. Wrote SQL queries to filter, join, and aggregate large-scale usage data and integrated Google Fonts API metadata to create structured datasets for downstream analysis and visualization. Combined web exposure, font support, and CNN-derived visual similarity features and applied K-Means clustering to uncover patterns and identify underserved writing systems.</p>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">SQL (BigQuery)</span>
+<span class="tag">pandas</span>
+<span class="tag">NumPy</span>
+<span class="tag">PyTorch</span>
+<span class="tag">REST API</span>
+</div>
+</article>
+</div>
+</section>
+</div>
+</main>
+</body>
+</html>
