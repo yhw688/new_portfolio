@@ -48,3 +48,33 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   .two,.cards{grid-template-columns:1fr}
   .portrait-card{width:min(56vw,205px)}
 }
+
+.experience-grid{--timeline-gutter:clamp(24px,5vw,54px);--timeline-marker:32px;position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(15px,2.5vw,26px);max-width:850px;padding-left:var(--timeline-gutter)}
+.experience-grid::before{content:"";position:absolute;top:var(--timeline-marker);bottom:0;left:7px;width:2px;background:var(--line)}
+.experience-card::before{content:"";position:absolute;top:var(--timeline-marker);left:calc(1px - var(--timeline-gutter));width:12px;height:12px;box-sizing:border-box;transform:translateY(-50%);border:2px solid var(--paper);border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.experience-card{--banner:#deefec;--banner-ink:#1b545e;position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px}
+.experience-card--research{--banner:#e3edf8;--banner-ink:#2c5078}
+.experience-card--tutoring{--banner:#f7ebcf;--banner-ink:#654a21}
+.experience-card--business{--banner:#f4e7e4;--banner-ink:#713f45}
+.experience-banner{height:clamp(155px,23vw,230px);display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr);place-items:center;overflow:hidden;border-radius:15px 15px 0 0;background:var(--banner)}
+.experience-banner img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+.experience-card--versant .experience-banner{background:#080a0c}
+.experience-card--research .experience-banner{background:#ffc907}
+.experience-card--tutoring .experience-banner{background:radial-gradient(ellipse at center,#171616 0%,#0b0b0b 62%,#08090a 100%)}
+.experience-card--research .experience-banner img,
+.experience-card--tutoring .experience-banner img{
+  width:auto;
+  max-width:100%;
+  mask-image:linear-gradient(90deg,transparent 1%,#000 6%,#000 94%,transparent 99%),
+             linear-gradient(180deg,transparent 0%,#000 6%,#000 92%,transparent 99%);
+  mask-composite:intersect;
+}
+.experience-card--business .experience-banner{background:#f8f4f1}
+.experience-body{display:flex;flex:1;flex-direction:column;padding:clamp(16px,2.7vw,26px)}
+.experience-heading{padding-bottom:13px;border-bottom:1px solid var(--line)}
+.experience-heading .meta{margin:5px 0 0}
+.experience-body .experience-points{margin:15px 0 18px}
+.experience-skills{margin-top:auto;padding-top:13px;border-top:1px solid var(--line)}
+.experience-skills h3{font-size:14px;margin:0 0 8px}
+.experience-skills ul{list-style:none;padding:0;margin:0}
+.experience-skills .tag{border-radius:999px}
